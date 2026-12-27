@@ -6,7 +6,7 @@ Nadia Iqlimah (2410010215)
 
 ## Isi repository
 - `Analisis Penyakit Hati Nadia Iqlimah.ipynb`: kode pengolahan data, hasil, dan grafik
-- `Artikel Penyakit Hati Nadia Iqlimah.docx`: artikel
+- `Artikel Penyakit Hati Nadia Iqlimah.pdf`: artikel
 
 ## Data
 ILPD (Indian Liver Patient Dataset), UCI Machine Learning Repository, lisensi CC BY 4.0.
